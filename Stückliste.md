@@ -1,9 +1,9 @@
-- [ ] 12× IR-Lichtschranken-Paar (Break-Beam, 5 V) oder IR-Gabelsensoren
+- [x] 12× IR-Lichtschranken-Paar (Break-Beam, 5 V) oder IR-Gabelsensoren z.B. TCRT5000/FC-51
 
 
 - [x] 4× 28BYJ-48 5 V Schrittmotor + 4× ULN2003 Treiberboards
 
-- [ ] 1× TM1637 4-Digit oder 1-Digit Modul (2-Pin) – wir nutzen 1 Ziffer für Führungsbahn
+- [x] 1× LED-7-Segment-Anzeige für Darstellung der Führungsbahn (18101BH)
 
 - [ ] 1× WS2812B LED-Streifen (z. B. 60 LEDs) oder 12 V-LED-Streifen + 3× N-MOSFET + Vorwiderstände
 
